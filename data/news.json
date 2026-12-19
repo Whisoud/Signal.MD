@@ -1,5 +1,37 @@
 [
   {
+    "id": "fd16613f-0c3a-46c4-ad81-167b804e32a9",
+    "title": "手术机器人赛道，“卖水人”登场",
+    "source": "动脉网",
+    "category": "Insights",
+    "level": "A",
+    "tags": [
+      "可穿戴/IoT"
+    ],
+    "time": "2026-12-19T14:05:00+00:00",
+    "url": "https://www.vbdata.cn/1519110189",
+    "summary": "随着直观医疗、强生及美敦力等巨头推动全球手术机器人市场爆发，预计2035年规模将超637亿美元。行业火热吸引大量高校实验室与初创企业涌入，但其普遍面临机械电气等工程化短板及软硬件集成难题，尤其是算法在真实硬件上的实时性安全挑战。在此背景下，Boggs Systems于12月15日发布SurgicalCore OS平台及SC-200桌面式研发设备，定位为手术机器人赛道的“卖水人”。该系统售价2450...",
+    "full_content": "<html><body><div><div class=\"content\" data-v-3f76d679=\"\"><p>12月15日，一家名为Boggs Systems的机器人企业发布了SurgicalCore OS软件平台和SC-200桌面式研发设备，这套24500美元的系统在同日开放预定。这家公司的规模并不大，创始人名为Jeff Boggs，公开信息显示目前并没有融资记录，但它的业务类型却有想象空间。这家企业造的不是手术机器人，却是手术机器人的研发工具。</p><p><br/></p><p><img alt=\"1.jpg\" src=\"http://cdn.vcbeat.top/upload/image/12/12/18/57/1797598668886538.jpg/dmw\"/></p><p>Boggs Systems的SC-200 Orin桌面式研发设备</p><p><br/></p><p>把镜头拉远，手术机器人的火热肉眼可见。随着涌入这个赛道的淘金者与日俱增，手术机器人“卖水人”的行当也逐渐引人关注。这个赛道究竟是否成立，未来有没前景？</p><p><br/></p><p><br/></p><p>几个数字可以说明手术机器人当下的火热状态。</p><p><br/></p><p>拥有达芬奇机器人的直观医疗在2025年完成315.3万台达芬奇手术，同比增18%；装机11106台，同比增12%，其中新版达芬奇5装机870台；全年收入达到100.6亿美元。</p><p><br/></p><p>直观医疗的巨大成功也吸引了众多后来者。强生OTTAVA在2026年7月拿到FDA授权，美敦力Hugo接连拿下泌尿与上腹部许可，行业预测手术机器人一家独大的时代即将结束。</p><p><br/></p><p>增长还在继续。据Towards Healthcare整理的财报口径，2026年三季度末，达芬奇系统装机已达12094台，单季完成约90.6万台手术；OTTAVA的落地也在提速，2026年11月19日，强生宣布休斯敦的Memorial Hermann德州医疗中心成为全美首家装机医院。</p><p><br/></p><p>国内市场同样火热，截至2025年下半年，腔镜一类手术机器人已有约16款产品获批，仅2025年就新添5款国产腔镜手术机器人，骨科手术机器人获批的更是超过50款。</p><p><br/></p><p>据外媒测算，全球手术机器人市场将从2025年的135.8亿美元涨到2035年的637.3亿美元，十年涨到四倍多。市场热度可见一斑。</p><p><br/></p><p>越来越多的人涌入这个赛道，更多的新面孔是高校实验室和初创公司。一般而言，这些初创机构的长项是算法，机械、电气这些工程能力是短板。这也是为何Boggs在新闻稿里将大学实验室和医疗科技初创企业列为目标客户的原因。</p><p><br/></p><p>这些初创企业要把算法从离线的研究电脑搬上真实硬件，面临几个痛点。</p><p><br/></p><p>首先是实时性。即便是实验室里跑得再流畅的算法，到了真机上，一帧的延迟就可能是安全隐患，没人敢把它推上手术台。软硬件集成更麻烦，相机、机械臂、光学组件等核心器件，每家设备的接口都不一样，每个团队都在重复对接同一批底层问题。此外，还有安全监管和合规问题，无论是投资方、学术方乃至未来的监管，都要看可复现的过程记录。按Boggs的说法，这些痛点可以让团队卡壳半年以上。</p><p><br/></p><p>自建这样一支工程团队，需要机械、电气、嵌入式、安全合规等多类专业人才，高校养不起，初创企业也等不起。即便想要采购，也面临工具做出来不符合要求的问题。更为关键的是，这些痛点是每个企业都会遇到的痛点，概不例外。</p><p><br/></p><p>这些痛点也就成为了手术机器人“卖水人”赛道得以成立的基础。这些无法省略的固定成本对单家实验室是一笔省不掉的开销，对行业来说就是一个空着的市场位置。一旦有了标准产品，手术机器人的初创企业就能把更多资源投入到优势环节。</p><p><br/></p><p><br/></p><p>目前，这个赛道已有一些玩家，各自以不同的模式来扮演“卖水人”的角色。</p><p><br/></p><p>分量最重的要数Surgical Science。这家瑞典公司不造手术机器人，专做嵌入式手术仿真与培训软件。</p><p><br/></p><p>它的客户名单里既有医院与培训中心，也有手术机器人厂商。2025年，其净销售额为9.92亿瑞典克朗，约合1亿美元，证明这个赛道的商业潜力。收入以授权费为主，2023年披露口径里授权收入约占三成；2025年净销售额同比增长约12%。2021年，Surgical Science还从3D Systems手中买下仿真培训品牌Simbionix，此前已收购Mimic Technologies。</p><p><br/></p><p>手术机器人领域一家独大的直觉外科则是另外一套打法。</p><p><br/></p><p>直观医疗基金会把退役的达芬奇系统改造成开源科研平台dVRK，捐给全球10个国家的30多所大学。平台的控制器设计开源，团队可以自己买元件组装。平台采用申请制开放，龙头亲自给科研界供给工具，分文不取。</p><p><br/></p><p>英伟达的路线同样类似，它在2025年3月发布Isaac for Healthcare，可实现训练、仿真到机上部署的全流程开发栈，仿真、合成数据和部署工具打包开放，核心组件免费，变现则靠卖算力硬件。公开信息显示，Virtual Incision用它生成手术合成数据，Moon Surgical用它开发自主机器人原型，血管介入公司XCath用它搭建数字孪生，一批手术机器人公司已经在用。</p><p><br/></p><p>Boggs把这件东西明码实价摆上了市场。</p><p><br/></p><p>官方信息显示，SurgicalCore OS负责算法运行和数据记录，SC-200桌面设备内置英伟达Orin NX模组，另配一颗独立的安全监控芯片，软件平台加硬件一套24500美元，按官网信息是按照美国高校的采购制度设计，正好符合美国高校单一来源采购的免招标门槛线下，实验室不用走招标流程就能直接下单。软件平台再按年授权，官网标注的大学档位低于5000美元一年。对于那些已有工作站、只想补充安全层的团队，则另有19500美元的纯安全附件SC-100。此外，公司也提供非标接口定制，需额外增加25000-45000美元。</p><p><br/></p><p>在Boggs提供的服务中，5项5天5000美元的云端评估颇为值得一提。按官网口径，这部分服务交付的是覆盖20项危害的ISO 14971故障验证档案，外加一份带签名的零患者数据记录，而不只是试跑报告。</p><p><br/></p><p><br/></p><p>根据Boggs官网宣称，这套工具能帮实验室规避约200万美元的自研成本。若果真如此，显然有着足够的商业化前景。</p><p><br/></p><p>当然，这个赛道仍然处于一个非常早期的状态，包括Boggs的商业模式能否成立仍面临挑战。首先，大厂的免费平台和捐赠体系可能会吸走相当一部分重视成本的客户，此外，平台商如果把工具越做越全，独立“卖水人”的空间就会被逐渐压扁。</p><p><br/></p><p>但不得不承认，越来越火热的手术机器人赛道的确需要更易得的、可以解决实际痛点的研发平台。Boggs这类企业的出现，也使得整条赛道的研发工具环节，从此多了一个按照采购制度设计且明码标价的选择。</p></div> </div></body></html>",
+    "lang": "zh",
+    "created_at": "2026-12-19T14:05:52.512565+00:00"
+  },
+  {
+    "id": "da5c9c8d-79fd-4c95-a56f-c53a4d5d90bb",
+    "title": "How to Organize Personal Health Records Effectively",
+    "source": "Medium",
+    "category": "Insights",
+    "level": "B",
+    "tags": [
+      "医学影像"
+    ],
+    "time": "2026-12-19T06:09:00+00:00",
+    "url": "https://medium.com/@simasoreng7/how-to-organize-personal-health-records-effectively-1665e60f5280",
+    "summary": "How to Organize Your Personal Health Records for Better Everyday HealthcareContinue reading on Medium »...",
+    "full_content": "<div class='medium-fallback'><p><em>Note: This article is behind Medium's Paywall. Here is the summary:</em></p><br><p><div class=\"medium-feed-item\"><p class=\"medium-feed-snippet\">How to Organize Your Personal Health Records for Better Everyday Healthcare</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/@simasoreng7/how-to-organize-personal-health-records-effectively-1665e60f5280?source=rss------digital_health-5\">Continue reading on Medium »</a></p></div></p></div>",
+    "lang": "en",
+    "created_at": "2026-12-19T14:05:52.512565+00:00"
+  },
+  {
     "id": "3f3ee7de-49ce-4442-adf4-0edec000490f",
     "title": "苹果卖了12年硬件，第一次直接卖健康服务",
     "source": "动脉网",
@@ -3322,38 +3354,5 @@
     "full_content": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/V3_Hero_Image.max-600x600.format-webp.webp\">Developers can use MedGemma 2, our most advanced open model for health AI, to build clinical tools for servers or offline devices.",
     "lang": "en",
     "created_at": "2026-12-03T18:06:53.205009+00:00"
-  },
-  {
-    "id": "96fafc40-cfb5-4542-8441-3db4d5f39f4e",
-    "title": "OpenAI and AWS expand partnership at re:Invent",
-    "source": "OpenAI News",
-    "category": "Product",
-    "level": "B",
-    "tags": [
-      "医学影像",
-      "大模型"
-    ],
-    "time": "2026-12-01T16:30:00+00:00",
-    "url": "https://openai.com/index/openai-aws-reinvent-2026",
-    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production....",
-    "full_content": "",
-    "lang": "zh",
-    "created_at": "2026-12-02T13:50:54.521486+00:00"
-  },
-  {
-    "id": "25b4d04c-ef1b-4ae0-9547-58be4bd6f0a5",
-    "title": "Transforming Healthcare through Artificial Intelligence: From Clinical Medicine to Global…",
-    "source": "Medium",
-    "category": "Insights",
-    "level": "A",
-    "tags": [
-      "监管合规"
-    ],
-    "time": "2026-12-01T16:23:00+00:00",
-    "url": "https://medium.com/illumination/transforming-healthcare-through-artificial-intelligence-from-clinical-medicine-to-global-80cc2e8ecedb",
-    "summary": "Dr. Hira Fareed on AI-Powered Medical Diagnostics, Digital Health Entrepreneurship, Women&#x2019;s Leadership in Technology, and the Future of&#x2026;Continue reading on ILLUMINATION »...",
-    "full_content": "<div class='medium-fallback'><p><em>Note: This article is behind Medium's Paywall. Here is the summary:</em></p><br><p><div class=\"medium-feed-item\"><p class=\"medium-feed-image\"><a href=\"https://medium.com/illumination/transforming-healthcare-through-artificial-intelligence-from-clinical-medicine-to-global-80cc2e8ecedb?source=rss------digital_health-5\"><img src=\"https://cdn-images-1.medium.com/max/600/1*4-X9Gf_2M-wlApcxA2iljw.jpeg\" width=\"600\" /></a></p><p class=\"medium-feed-snippet\">Dr. Hira Fareed on AI-Powered Medical Diagnostics, Digital Health Entrepreneurship, Women&#x2019;s Leadership in Technology, and the Future of&#x2026;</p><p class=\"medium-feed-link\"><a href=\"https://medium.com/illumination/transforming-healthcare-through-artificial-intelligence-from-clinical-medicine-to-global-80cc2e8ecedb?source=rss------digital_health-5\">Continue reading on ILLUMINATION »</a></p></div></p></div>",
-    "lang": "en",
-    "created_at": "2026-12-02T13:50:54.521486+00:00"
   }
 ]
